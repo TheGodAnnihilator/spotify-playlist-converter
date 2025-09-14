@@ -1,0 +1,33 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.env
+.venv/
+venv/
+env/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE/editor settings
+.vscode/
+.idea/
+*.suo
+*.user
+*.sln
+
+# Application artifacts
+build/
+dist/
+*.egg-info/
+
+# PyInstaller
+launcher.spec
+
+# Local config & cache
+.spotify_converter/
+config.json
+converter.db
